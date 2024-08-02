@@ -1,8 +1,12 @@
-# Meeting Notes
+# Meetings 
 
-## 2024
+- Regular Zoom Link: [zoom.us/j/94784185477](https://zoom.us/j/94784185477) (Passcode: 985109)
+
+## Notes
+
+### 2024
 
 - August
-    - [?](2024-8-?)
+    - [16](2024-8-16)
 
 For previous meetings, see [here](https://github.com/ud-turkic/udtw23/wiki/Meetings).
