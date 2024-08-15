@@ -1,4 +1,4 @@
-# Meetings 
+# Meetings
 
 - Regular Zoom Link: [zoom.us/j/94784185477](https://zoom.us/j/94784185477) (Passcode: 985109)
 
