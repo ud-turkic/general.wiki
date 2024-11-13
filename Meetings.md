@@ -7,7 +7,7 @@
 ### 2024
 
 - November
-    - [13](2024-11-13)
+    - [13](2024-11-13) (copula subgroup)
 - October
     - [24](2024-10-24)
 - August
