@@ -6,6 +6,8 @@
 
 ### 2024
 
+- December
+    - [11](2024-12-11) (copula subgroup)
 - November
     - [27](2024-11-27) (copula subgroup)
     - [13](2024-11-13) (copula subgroup)
