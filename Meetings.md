@@ -6,7 +6,11 @@
 
 ### 2024
 
+- January
+    - [8](2025-1-8) (copula subgroup)
+    - [7](2025-1-7) (-ki document finalization)
 - December
+    - [13](2024-12-13) (-ki document finalization)
     - [11](2024-12-11) (copula subgroup)
 - November
     - [27](2024-11-27) (copula subgroup)
