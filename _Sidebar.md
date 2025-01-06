@@ -1,3 +1,3 @@
-# Sidebar
+# Quick links
 
 - [Meetings](Meetings)
