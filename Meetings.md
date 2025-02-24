@@ -6,6 +6,8 @@
 
 ### 2024
 
+- February
+    - [21](2025-2-21) (copula subgroup)
 - January
     - [8](2025-1-8) (copula subgroup)
     - [7](2025-1-7) (-ki document finalization)
