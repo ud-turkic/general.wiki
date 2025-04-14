@@ -13,6 +13,6 @@
 | 2025 | January  | [7](2025-1-7) (-ki document finalization), [8](2025-1-8) (copula subgroup) |
 |      | February | [21](2025-2-21) (copula subgroup) |
 |      | March    | [7](2025-3-7) (copula subgroup), [14](2025-3-14), [28](2025-3-28) (copula subgroup) |
-|      | April    | [11](2025-4-11) (copula subgroup) |
+|      | April    | [11](2025-4-11) (copula subgroup), [25](2025-4-25) (copula subgroup) |
 
 For previous meetings, see [here](https://github.com/ud-turkic/udtw23/wiki/Meetings).
