@@ -15,6 +15,6 @@
 | | March | [7](2025-3-7) (copula subgroup), [14](2025-3-14), [28](2025-3-28) (copula subgroup) |
 | | April | [11](2025-4-11) (copula subgroup), [25](2025-4-25) (copula subgroup) |
 | | August | [26](2025-8-26) (UDTW25) |
-| | October | [?](2025-10-?) |
+| | October | [6-10](2025-10-6-10) |
 
 For previous meetings, see [the page](https://github.com/ud-turkic/udtw23/wiki/Meetings).
